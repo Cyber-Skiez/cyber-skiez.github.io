@@ -1,12 +1,12 @@
-# Cyber Skiez
+# Samuel Lopez Jr
 
 Welcome to my portfolio! I’m a non-traditional student of cybersecurity, and I hold a Google Data Analytics certification.
 
 ## Skills
 
-## Programming Languages - Python, SQL, R
-## Data Analysis - Wrangling, cleaning, visualization, ETL, analysis...
-## Prompt engineering, Kali Linux, problem solving, ability to see patterns,
+-Programming Languages - Python, SQL, R, Kali Linux
+-Data analysis - Wrangling, cleaning, visualization, ETL, EDA
+-Prompt engineering, problem solving, ability to see patterns
 
 ## Projects
 -In progress
@@ -34,6 +34,9 @@ Welcome to my portfolio! I’m a non-traditional student of cybersecurity, and I
 - GitHub: https://github.com/Cyber-Skiez
 - LinkedIn: www.linkedin.com/in/samuel-a-lopez-jr 
 - Portfolio: https://cyber-skiez.github.io
+
+## Location
+- Oakland, CA
 
 ## Thanks for Visiting
 
