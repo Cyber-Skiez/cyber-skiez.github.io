@@ -14,11 +14,6 @@ Welcome to my portfolio! I’m a non-traditional student of cybersecurity, and I
 ## Project 1: Personal Portfolio Website
 -In progress
 
-## Project 2: Web App / Product Concept
-- Created a responsive web app focused on usability and performance.
-- Implemented modern UI patterns and streamlined interactions.
-- Technologies: React, CSS, API Integration
-
 ## Education
 
 - Currently attending Western Governors University (BS Cybersecurity
