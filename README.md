@@ -1,6 +1,6 @@
 # Samuel Lopez Jr
 
-Welcome to my portfolio! I hold a Google Data Analytics certification. I am attending Western Governors University, and working on my B.S. in Cybersecurity and Assurance. My ultimate goal is to continue my studies so I can obtain the proper training to perform cybersecurity on satellite systems. It is a field that fascinates me. 
+Welcome to my portfolio! I hold a Google Data Analytics certification. I am attending Western Governors University, and working on my B.S. in Cybersecurity and Information Assurance. My ultimate goal is to continue my studies so I can obtain the proper training to perform cybersecurity on satellite systems. It is a field that fascinates me. 
 
 ## Skills
 
