@@ -1,6 +1,6 @@
 # Samuel Lopez Jr
 
-Welcome to my portfolio! I’m a non-traditional student of cybersecurity, and I hold a Google Data Analytics certification.
+Welcome to my portfolio! I hold a Google Data Analytics certification. I am attending Western Governors University, and working on my B.S. in Cybersecurity and Assurance. My ultimate goal is to continue my studies so I can obtain the proper training to perform cybersecurity on satellite systems. It is a field that fascinates me. 
 
 ## Skills
 
@@ -40,7 +40,7 @@ Welcome to my portfolio! I’m a non-traditional student of cybersecurity, and I
 
 ## Thanks for Visiting
 
-Thank you for taking the time to explore my work. I’m always open to collaboration, freelance opportunities, and new challenges.
+Thank you for taking the time to explore my work. I’m always open to collaboration, freelance opportunities, new challenges, and instructions and/or critique. I am here to learn.
 
 ---
 
