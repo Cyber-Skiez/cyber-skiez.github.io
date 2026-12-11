@@ -11,9 +11,6 @@ Welcome to my portfolio! I hold a Google Data Analytics certification. I am atte
 ## Projects
 projects/cyclistic-bike-share
 
-## Project 1: Personal Portfolio Website
--In progress
-
 ## Education
 
 - Currently attending Western Governors University (BS Cybersecurity
