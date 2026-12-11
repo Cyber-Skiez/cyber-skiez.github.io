@@ -4,9 +4,11 @@ Welcome to my portfolio! I hold a Google Data Analytics certification. I am atte
 
 ## Skills
 
--Programming Languages - Python, SQL, R, Kali Linux
--Data analysis - Wrangling, cleaning, visualization, ETL, EDA
--Prompt engineering, problem solving, ability to see patterns
+-Programming Languages - Python, SQL, R, Kali Linux, Microsoft Excel,
+Power BI
+-Data analysis - Wrangling, cleaning, visualization, ETL, EDA, Joins
+-Prompt engineering, problem solving, ability to see patterns, eefective
+communication, visualizations
 
 ## Projects
 projects/cyclistic-bike-share
