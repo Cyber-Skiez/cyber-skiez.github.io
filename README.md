@@ -9,7 +9,7 @@ Welcome to my portfolio! I hold a Google Data Analytics certification. I am atte
 -Prompt engineering, problem solving, ability to see patterns
 
 ## Projects
--In progress
+projects/cyclistic-bike-share
 
 ## Project 1: Personal Portfolio Website
 -In progress
